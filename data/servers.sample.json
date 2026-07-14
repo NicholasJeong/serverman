@@ -1,0 +1,38 @@
+[
+  {
+    "name": "sample-server-1",
+    "ip": "192.168.0.10",
+    "location": "예시-위치",
+    "model": "RaspberryPi 4B",
+    "cpu": "arm 64bit",
+    "memory": "4GB",
+    "disk": "32GB",
+    "os": "Raspbian Lite 64bit",
+    "note": "샘플 서버입니다. 실제 정보로 교체하세요.",
+    "services": [
+      {
+        "name": "예시 웹서비스",
+        "port": ":3000",
+        "lang": "node.js"
+      }
+    ],
+    "active": true,
+    "id": "sample000000001",
+    "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "name": "sample-server-2",
+    "ip": "192.168.0.11",
+    "location": "예시-위치",
+    "model": "Intel NUC",
+    "cpu": "Intel i5",
+    "memory": "8GB",
+    "disk": "256GB",
+    "os": "Ubuntu",
+    "note": "",
+    "services": [],
+    "active": true,
+    "id": "sample000000002",
+    "updatedAt": "2026-01-01T00:00:00.000Z"
+  }
+]

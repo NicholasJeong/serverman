@@ -3,3 +3,6 @@ npm-debug.log*
 .DS_Store
 *.log
 logs/
+
+# 실제 서버 정보 (servers.sample.json 참고)
+data/servers.json
