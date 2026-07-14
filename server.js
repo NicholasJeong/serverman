@@ -8,13 +8,20 @@ app.use(compression());
 const PORT = process.env.PORT || 3003;
 const HOST = process.env.HOST || '0.0.0.0';
 const DATA_FILE = path.join(__dirname, 'data', 'servers.json');
+const SAMPLE_FILE = path.join(__dirname, 'data', 'servers.sample.json');
 
 // data 디렉토리 생성
 if (!fs.existsSync(path.join(__dirname, 'data'))) {
     fs.mkdirSync(path.join(__dirname, 'data'));
 }
+// 데이터 파일이 없으면 샘플에서 생성 (샘플도 없으면 빈 배열)
 if (!fs.existsSync(DATA_FILE)) {
-    fs.writeFileSync(DATA_FILE, '[]');
+    if (fs.existsSync(SAMPLE_FILE)) {
+        fs.copyFileSync(SAMPLE_FILE, DATA_FILE);
+        console.log('servers.json 이 없어 servers.sample.json 에서 생성했습니다.');
+    } else {
+        fs.writeFileSync(DATA_FILE, '[]');
+    }
 }
 
 app.use(express.json());
