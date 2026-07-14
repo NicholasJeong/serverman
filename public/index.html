@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Server Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Server Manager</h1>
+        <button id="btn-add-server" class="btn btn-primary">+ 서버 추가</button>
+    </header>
+    <main>
+        <section class="server-list">
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="서버명, IP, 서비스로 검색...">
+            </div>
+            <div class="list-header">
+                <span class="col-name">서버명</span>
+                <span class="col-ip">IP</span>
+                <span class="col-model">모델</span>
+                <span class="col-services">서비스</span>
+                <span class="col-status">상태</span>
+            </div>
+            <ul id="server-list"></ul>
+        </section>
+        <section class="server-detail" id="server-detail">
+            <div class="empty-state">
+                <p>좌측 목록에서 서버를 선택하세요</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- 서버 추가/수정 모달 -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal">
+            <h2 id="modal-title">서버 추가</h2>
+            <form id="server-form">
+                <input type="hidden" id="form-id">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>서버명 *</label>
+                        <input type="text" id="form-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>IP 주소 *</label>
+                        <input type="text" id="form-ip" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>설치 위치</label>
+                        <input type="text" id="form-location" placeholder="예: IDC 1층 A-rack">
+                    </div>
+                    <div class="form-group">
+                        <label>서버 모델</label>
+                        <input type="text" id="form-model" placeholder="예: Dell PowerEdge R740">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>CPU</label>
+                        <input type="text" id="form-cpu" placeholder="예: Xeon E5-2680 v4 x2">
+                    </div>
+                    <div class="form-group">
+                        <label>메모리</label>
+                        <input type="text" id="form-memory" placeholder="예: 64GB">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>디스크</label>
+                        <input type="text" id="form-disk" placeholder="예: SSD 1TB x2 (RAID1)">
+                    </div>
+                    <div class="form-group">
+                        <label>OS</label>
+                        <input type="text" id="form-os" placeholder="예: Ubuntu 22.04 LTS">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>비고</label>
+                    <textarea id="form-note" rows="2" placeholder="기타 메모"></textarea>
+                </div>
+
+                <div class="form-section">
+                    <div class="form-section-header">
+                        <h3>서비스 목록</h3>
+                        <button type="button" class="btn btn-small" id="btn-add-service">+ 서비스 추가</button>
+                    </div>
+                    <div id="services-container"></div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn btn-cancel" id="btn-cancel">취소</button>
+                    <button type="submit" class="btn btn-primary">저장</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,172 @@
+[
+  {
+    "name": "apatite",
+    "ip": "192.168.0.253",
+    "location": "TMB2F-L1",
+    "model": "오드로이드 XU4",
+    "cpu": "arm 32bit",
+    "memory": "4GB",
+    "disk": "",
+    "os": "",
+    "note": "",
+    "services": [
+      {
+        "name": "인천공항 직항 노선도",
+        "port": "/flight",
+        "lang": "php"
+      },
+      {
+        "name": "네트워크 IP맵",
+        "port": ":3000",
+        "lang": "node.js"
+      },
+      {
+        "name": "로비 사이니지",
+        "port": "/3000cc",
+        "lang": "html/php"
+      }
+    ],
+    "active": true,
+    "id": "mrham5vmd28p56",
+    "updatedAt": "2026-07-12T04:28:08.386Z"
+  },
+  {
+    "name": "bronzite",
+    "ip": "192.168.0.100",
+    "location": "TMB2F-L2",
+    "model": "Raspberrypi 4B",
+    "cpu": "",
+    "memory": "4GB",
+    "disk": "",
+    "os": "",
+    "note": "",
+    "services": [],
+    "active": true,
+    "id": "mrhc2pdo63p15o",
+    "updatedAt": "2026-07-12T05:08:59.772Z"
+  },
+  {
+    "name": "celestine",
+    "ip": "192.168.0.16",
+    "location": "TMB1F-통신함",
+    "model": "RaspberryPi 2B",
+    "cpu": "",
+    "memory": "2GB",
+    "disk": "",
+    "os": "",
+    "note": "",
+    "services": [],
+    "active": true,
+    "id": "mrhc476518zgfq",
+    "updatedAt": "2026-07-12T05:10:09.485Z"
+  },
+  {
+    "name": "diopside",
+    "ip": "192.168.0.47",
+    "location": "TMB4F",
+    "model": "macBookPro 2005",
+    "cpu": "Intel i5",
+    "memory": "8GB",
+    "disk": "",
+    "os": "Ubuntu",
+    "note": "",
+    "services": [],
+    "active": true,
+    "id": "mrhc5p2qq2li3f",
+    "updatedAt": "2026-07-12T05:11:19.346Z"
+  },
+  {
+    "name": "emerald",
+    "ip": "192.168.0.27",
+    "location": "TMB2F-L3",
+    "model": "RaspberryPi 4B",
+    "cpu": "",
+    "memory": "4GB",
+    "disk": "",
+    "os": "",
+    "note": "",
+    "services": [
+      {
+        "name": "골프존:홀인원 현황판",
+        "port": ":8888/aignage.html",
+        "lang": "node.js"
+      },
+      {
+        "name": "골프존:나를 이겨라",
+        "port": "",
+        "lang": "node.js"
+      },
+      {
+        "name": "골프존:룸현황",
+        "port": "",
+        "lang": "python"
+      }
+    ],
+    "active": true,
+    "id": "mrhdrsjj8dyk3a",
+    "updatedAt": "2026-07-12T05:56:29.887Z"
+  },
+  {
+    "name": "garnet",
+    "ip": "192.168.0.32",
+    "location": "TMB2F-L4",
+    "model": "오드로이드-C5",
+    "cpu": "",
+    "memory": "4GB",
+    "disk": "",
+    "os": "ubuntu",
+    "note": "",
+    "services": [
+      {
+        "name": "주식 trader",
+        "port": ":8080",
+        "lang": ""
+      }
+    ],
+    "active": true,
+    "id": "mrhe12aw9tp0d0",
+    "updatedAt": "2026-07-12T06:03:42.440Z"
+  },
+  {
+    "name": "heliodor",
+    "ip": "192.168.0.46",
+    "location": "TMB2F-",
+    "model": "RaspberryPi 4B",
+    "cpu": "",
+    "memory": "4GB",
+    "disk": "",
+    "os": "Rasbian Lite 64bit",
+    "note": "",
+    "services": [
+      {
+        "name": "골프존:룸제어",
+        "port": "3000",
+        "lang": ""
+      }
+    ],
+    "active": true,
+    "id": "mrhe3dxuouqr8e",
+    "updatedAt": "2026-07-12T06:05:30.834Z"
+  },
+  {
+    "name": "opal",
+    "ip": "192.168.0.14",
+    "location": "TMB1F-홀인원박스뒤",
+    "model": "RaspberryPi 3A+",
+    "cpu": "",
+    "memory": "",
+    "disk": "",
+    "os": "Rasbian Lite 64bit",
+    "note": "",
+    "services": [
+      {
+        "name": "포레스트 음료 주문기",
+        "port": ":3010/order.html",
+        "lang": "node.js"
+      }
+    ],
+    "active": true,
+    "id": "mrhe78ebnlaw44",
+    "updatedAt": "2026-07-12T06:08:30.275Z"
+  }
+]
